@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93452536003",
+    "project_id": "uni-track-18a62",
+    "storage_bucket": "uni-track-18a62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93452536003:android:4f133eb136eb699b78fa76",
+        "android_client_info": {
+          "package_name": "com.sabiha.bsse51f23s018.uni_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD85II2DkQET0sfxtXgi14x3597zf2ugcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
